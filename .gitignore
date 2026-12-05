@@ -1,0 +1,55 @@
+# RPM / rpmbuild local tree
+BUILD/
+BUILDROOT/
+RPMS/
+SOURCES/
+SRPMS/
+
+# Built RPMs and SRPMs
+*.rpm
+
+# fedpkg / rpkg / mock / Copr local build outputs
+results_*/
+noarch/
+x86_64/
+aarch64/
+i686/
+ppc64le/
+s390x/
+riscv64/
+.build-*.log
+*.log
+clog
+
+# Downloaded upstream source archives (e.g. from spectool -g)
+*.tar.gz
+*.tar.xz
+*.tar.bz2
+*.tar.zst
+*.tgz
+*.zip
+*.asc
+*.sig
+*.sha256
+*.sha512
+
+# Patch & backup artifacts (keep *.patch tracked for RPM packaging)
+*.orig
+*.rej
+*.bak
+*.tmp
+
+# Markdown linter (rumdl)
+.rumdl_cache/
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS metadata
+.DS_Store
+.directory
+Thumbs.db
