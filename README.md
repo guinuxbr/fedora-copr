@@ -29,14 +29,15 @@ sudo dnf install <package-name>
 
 ## 📦 Available Packages
 
-| Package                        | Description                                                     | Upstream                                                                  | Status                     |
-| :----------------------------- | :-------------------------------------------------------------- | :------------------------------------------------------------------------ | :------------------------- |
-| **`kora-icon-theme`**          | SVG icon theme with lots of new icons for GNU/Linux             | [bikass/kora](https://github.com/bikass/kora)                             | Active                     |
-| **`nerd-fonts-firacode`**      | Iconic font aggregator, collection, & patcher                   | [ryanoasis/nerd-fonts](https://github.com/ryanoasis/nerd-fonts)           | Active                     |
-| **`nerd-fonts-hack`**          | Iconic font aggregator, collection, & patcher                   | [ryanoasis/nerd-fonts](https://github.com/ryanoasis/nerd-fonts)           | Active                     |
-| **`nerd-fonts-jetbrainsmono`** | Iconic font aggregator, collection, & patcher                   | [ryanoasis/nerd-fonts](https://github.com/ryanoasis/nerd-fonts)           | Active                     |
-| **`starship`**                 | Minimal, blazing-fast, and infinitely customizable shell prompt | [starship/starship](https://github.com/starship/starship)                 | Active                     |
-| ~~`quickemu`~~                 | Quickly create and run optimized Windows, macOS, and Linux VMs  | [quickemu-project/quickemu](https://github.com/quickemu-project/quickemu) | *In official Fedora repos* |
+| Package                        | Description                                                       | Upstream                                                                                  | Status |
+| :----------------------------- | :---------------------------------------------------------------- | :---------------------------------------------------------------------------------------- | :----- |
+| **`kora-icon-theme`**          | SVG icon theme with lots of new icons for GNU/Linux               | [bikass/kora](https://github.com/bikass/kora)                                             | Active |
+| **`nerd-fonts-firacode`**      | Iconic font aggregator, collection, & patcher                     | [ryanoasis/nerd-fonts](https://github.com/ryanoasis/nerd-fonts)                           | Active |
+| **`nerd-fonts-hack`**          | Iconic font aggregator, collection, & patcher                     | [ryanoasis/nerd-fonts](https://github.com/ryanoasis/nerd-fonts)                           | Active |
+| **`nerd-fonts-jetbrainsmono`** | Iconic font aggregator, collection, & patcher                     | [ryanoasis/nerd-fonts](https://github.com/ryanoasis/nerd-fonts)                           | Active |
+| **`starship`**                 | Minimal, blazing-fast, and infinitely customizable shell prompt   | [starship/starship](https://github.com/starship/starship)                                 | Active |
+| **`zsh-autosuggestions`**      | Suggestion expansion for Zsh based on the history and new entries | [zsh-users/zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions)         | Active |
+| **`zsh-syntax-highlighting`**  | Plugin for Zsh that provides syntax highlighting for the shell    | [zsh-users/zsh-syntax-highlighting](https://github.com/zsh-users/zsh-syntax-highlighting) | Active |
 
 ---
 
