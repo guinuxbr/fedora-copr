@@ -1,13 +1,12 @@
 Name: kora-icon-theme
-Version: 2.0.4
+Version: 2.0.6
 Release: 1%{?dist}
 Summary: Kora is an SVG icon theme with lots of new icons for GNU/Linux operating systems.
-License: GPL-3.0
+License: GPL-3.0-only
 URL: https://github.com/bikass/kora
 Source0: %{url}/archive/refs/tags/v%{version}.tar.gz
 BuildArch: noarch
 BuildRequires: fdupes
-Requires(post): gtk3
 
 %description
 Kora is an SVG icon theme with lots of new icons for GNU/Linux operating systems.
@@ -19,8 +18,6 @@ Kora is an SVG icon theme with lots of new icons for GNU/Linux operating systems
 # Nothing to do here
 
 %install
-%fdupes %{buildroot}
-
 # Delete useless files from source folder
 rm -f "kora/create-new-icon-theme.cache.sh"
 rm -f "kora/icon-theme.cache"
@@ -32,9 +29,8 @@ mkdir -p %{buildroot}/usr/share/icons
 cp -dr --no-preserve=mode "kora" %{buildroot}/usr/share/icons/kora
 cp -dr --no-preserve=mode "kora-pgrey" %{buildroot}/usr/share/icons/kora-pgrey
 
-# Install license
-mkdir -p %{buildroot}/usr/share/licenses/%{name}
-cp -p "LICENSE" %{buildroot}/usr/share/licenses/%{name}
+# Deduplicate installed icons
+%fdupes %{buildroot}/usr/share/icons
 
 %files
 %doc README.md
@@ -43,6 +39,9 @@ cp -p "LICENSE" %{buildroot}/usr/share/licenses/%{name}
 /usr/share/icons/kora-pgrey
 
 %changelog
+* Sat Dec 05 2026 GuinuxBR <guinuxbr@gmail.com> - 2.0.6-1
+- https://github.com/bikass/kora/releases/tag/v2.0.6
+
 * Mon Jun 22 2026 GuinuxBR <guinuxbr@gmail.com> - 2.0.4
 - https://github.com/bikass/kora/releases/tag/v2.0.4
 
